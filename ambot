@@ -1,0 +1,130 @@
+studycraft/
+│
+├── app/
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   │   ├── Admin/
+│   │   │   │   ├── DashboardController.php
+│   │   │   │   └── UserController.php
+│   │   │   │   └── ActivityController.php
+│   │   │   │   └── AdminDashboardController.php
+│   │   │   │
+│   │   │   ├── Student/
+│   │   │   │   └── DashboardController.php
+│   │   │   │
+│   │   │   ├── Teacher/
+│   │   │   │   └── DashboardController.php
+│   │   │   │   └── AIController.php
+│   │   │   │
+│   │   │   ├── Auth/
+│   │   │   │   ├── AuthenticatedSessionController.php
+│   │   │   │   ├── RegisteredUserController.php
+│   │   │   │   ├── PasswordController.php
+│   │   │   │   └── ...
+│   │   │   │
+│   │   │   ├── ProfileController.php
+│   │   │   └── Controller.php
+│   │   │   └── DashboardController.php
+│   │   │   └── LoginHistoryControler.php
+│   │   │
+│   │   └── Middleware/
+│   │       └── RoleMiddleware.php
+│   │
+│   ├── Models/
+│   │   ├── User.php
+│   │   ├── ActivityLog.php
+│   │   └── LoginHistory.php
+│   │   └── Document.php
+│   │
+│   │
+│   └── Services/
+│       ├── AIService.php
+│       ├── DocumentParser.php
+│       ├── FlashcardService.php
+│       ├── QuizService.php
+│       └── SummaryServices.php
+│
+├── bootstrap/
+│   └── app.php
+│   └── Providers.php
+│
+├── config/
+│
+├── database/
+│   ├── factories/
+│   │   └── UserFactory.php
+│   │
+│   ├── migrations/
+│   │   └── create_user_table.php
+│   │   └── create_cache_table.php
+│   │   └── create_jobs_table.php
+│   │   └── create_activity_logs_table.php
+│   │   └── create_login_histories_table.php
+│   │   └── create_documents_table.php
+│   │   └── add_ai_fields_to_documents_table.php
+│   │
+│   └── seeders/
+│       └──  DatabaseSeeder.php
+│     
+│
+├── public/
+│   └── build/
+│   
+│
+├── resources/
+│   ├── css/
+│   │   └── app.css
+│   │
+│   ├── js/
+│   │   └── app.js
+│   │
+│   └── views/
+│       ├── layouts/
+│       │   ├── app.blade.php
+│       │   ├── admin.blade.php
+│       │   ├── guest.blade.php
+│       │   └── navigation.blade.php
+│       │
+│       ├── dashboard/
+│       │   ├── admin.blade.php
+│       │   ├── student.blade.php
+│       │   └── teacher.blade.php
+│       │
+│       ├── admin/
+│       │   ├── users/
+│       │   │   ├── index.blade.php
+│       │   │   ├── create.blade.php
+│       │   │   └── edit.blade.php
+│       │   │
+│       │   │
+│       │
+│       ├── student/
+│       │   └── Documents/
+│       │       └── dashboar.blade.php
+│       │       └── welcome.blade.php
+│       │
+│       ├── auth/
+│       │   ├── login.blade.php
+│       │   ├── register.blade.php
+│       │   ├── forgot-password.blade.php
+│       │   └── reset-password.blade.php
+│       │   └──  ...
+│       │  
+│       ├── profile/
+│       │   └── edit.blade.php
+│       │
+│       └── welcome.blade.php
+│       └── dashboar.blade.php
+│
+├── routes/
+│   ├── web.php
+│   ├── auth.php
+│   └── console.php
+│
+├── storage/
+├── tests/
+├── vendor/
+├── .env
+├── composer.json
+├── package.json
+└── artisan
